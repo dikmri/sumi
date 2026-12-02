@@ -1,0 +1,2 @@
+# fontconfig keeps process-lifetime caches; not owned by the app
+leak:libfontconfig.so

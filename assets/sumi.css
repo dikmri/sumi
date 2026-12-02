@@ -1,0 +1,214 @@
+
+window.sumi {
+  background-color: #f4efe4;
+  color: #1f1b16;
+}
+window.sumi.dark {
+  background-color: #14120e;
+  color: #ede6d7;
+}
+headerbar.sumi-header {
+  background-color: #f4efe4;
+  background-image: none;
+  border-bottom: 1px solid #d9cfbc;
+  box-shadow: none;
+  min-height: 60px;
+  padding: 0 10px;
+}
+window.sumi.dark headerbar.sumi-header {
+  background-color: #14120e;
+  background-image: none;
+  border-bottom-color: #36312a;
+}
+.brand-seal {
+  background-color: #c23b22;
+  color: #fffdf7;
+  border-radius: 5px;
+  padding: 1px 7px 3px 7px;
+  font-family: "Noto Serif CJK JP";
+  font-size: 20px;
+  font-weight: 800;
+}
+.wordmark {
+  color: #1f1b16;
+  font-family: "Noto Serif CJK JP";
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+window.sumi.dark .wordmark { color: #ede6d7; }
+.wordmark-sub {
+  color: #7d7465;
+  font-family: "JetBrains Mono";
+  font-size: 9px;
+  letter-spacing: 1.4px;
+}
+window.sumi.dark .wordmark-sub { color: #8a8170; }
+button.icon-button {
+  min-width: 30px;
+  min-height: 30px;
+  padding: 1px 7px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  background-color: transparent;
+  background-image: none;
+  box-shadow: none;
+  color: #5a5246;
+  font-size: 15px;
+}
+button.icon-button:hover {
+  background-color: #e6ddcb;
+  background-image: none;
+  color: #1f1b16;
+}
+window.sumi.dark button.icon-button { color: #b3a993; }
+window.sumi.dark button.icon-button:hover { background-color: #2e2a23; color: #f4efe4; }
+.delete-button { color: #c23b22; }
+window.sumi.dark .delete-button { color: #ff6e4e; }
+.sidebar {
+  background-color: #221f1a;
+}
+window.sumi.dark .sidebar { background-color: #0e0d0b; }
+.sidebar-title {
+  color: #b3a993;
+  font-family: "JetBrains Mono";
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+.count {
+  color: #8a8170;
+  font-family: "JetBrains Mono";
+  font-size: 10px;
+}
+.search entry, entry.search {
+  background-color: #2e2a23;
+  background-image: none;
+  color: #f4efe4;
+  border: 1px solid #443d32;
+  border-radius: 9px;
+  padding: 7px 9px;
+  font-size: 13px;
+  outline: none;
+  box-shadow: none;
+}
+.search entry:focus, entry.search:focus {
+  border-color: #c23b22;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(194, 59, 34, 0.25);
+}
+.search image, .search button { color: #b3a993; }
+.sumi-list {
+  background-color: transparent;
+}
+.sumi-list row {
+  background-color: transparent;
+  border-radius: 8px;
+  margin: 2px 8px;
+  padding: 9px 10px;
+}
+.sumi-list row:hover {
+  background-color: #2e2a23;
+}
+.sumi-list row:selected {
+  background-color: #3a332a;
+  border-left: 3px solid #c23b22;
+}
+.sumi-list row:selected label.note-title { color: #fffdf7; }
+.sumi-list row:selected label.note-preview { color: #d8cdb8; }
+.sumi-list row:selected label.note-age { color: #b3a993; }
+label.note-title {
+  color: #f4efe4;
+  font-family: "Noto Serif CJK JP";
+  font-size: 14px;
+  font-weight: 700;
+}
+label.note-preview {
+  color: #b3a993;
+  font-size: 11px;
+}
+label.note-age {
+  color: #8a8170;
+  font-family: "JetBrains Mono";
+  font-size: 9px;
+}
+.placeholder {
+  color: #8a8170;
+  font-size: 12px;
+  padding: 18px;
+}
+.sidebar-footer {
+  padding: 10px 14px 16px 14px;
+}
+.new-note {
+  background-color: #c23b22;
+  background-image: none;
+  color: #fffdf7;
+  border: 1px solid #c23b22;
+  border-radius: 8px;
+  padding: 9px 12px;
+  font-size: 13px;
+  font-weight: 700;
+  box-shadow: none;
+}
+.new-note:hover {
+  background-color: #d64a30;
+  background-image: none;
+  border-color: #d64a30;
+}
+.hint {
+  color: #8a8170;
+  font-family: "JetBrains Mono";
+  font-size: 9px;
+}
+.editor {
+  background-color: #fffdf7;
+}
+window.sumi.dark .editor { background-color: #1b1914; }
+.doc-bar {
+  padding: 20px 56px 14px 56px;
+  border-bottom: 1px solid #e6ddcb;
+}
+window.sumi.dark .doc-bar { border-bottom-color: #36312a; }
+.doc-title {
+  color: #1f1b16;
+  font-family: "Noto Serif CJK JP";
+  font-size: 22px;
+  font-weight: 700;
+}
+window.sumi.dark .doc-title { color: #ede6d7; }
+.doc-meta {
+  color: #7d7465;
+  font-family: "JetBrains Mono";
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+window.sumi.dark .doc-meta { color: #8a8170; }
+.editor-scroll {
+  background-color: #fffdf7;
+}
+window.sumi.dark .editor-scroll { background-color: #1b1914; }
+textview.sumi-editor {
+  background-color: transparent;
+  color: #26221c;
+  font-family: "Noto Serif CJK JP";
+  font-size: 16px;
+}
+window.sumi.dark textview.sumi-editor { color: #ede6d7; }
+textview.sumi-editor text { background-color: transparent; }
+textview.sumi-editor:focus { outline: none; }
+.statusbar {
+  padding: 9px 56px;
+  border-top: 1px solid #e6ddcb;
+  background-color: #fffdf7;
+}
+window.sumi.dark .statusbar {
+  background-color: #1b1914;
+  border-top-color: #36312a;
+}
+.status-text {
+  color: #7d7465;
+  font-family: "JetBrains Mono";
+  font-size: 10px;
+}
+window.sumi.dark .status-text { color: #8a8170; }
